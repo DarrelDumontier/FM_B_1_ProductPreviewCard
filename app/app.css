@@ -1,15 +1,27 @@
 @import "tailwindcss";
 
 @theme {
-  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif,
-    "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  --font-sans: "Montserrat", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Fraunces", serif;
+
+  --color-app-green-500: hsl(158, 36%, 37%);
+  --color-app-green-700: hsl(158,42%, 18%);
+  --color-app-black: hsl(212, 21%, 14%);
+  --color-app-Grey: hsl(228, 12%, 48%);
+  --color-app-Cream: hsl(30, 38%, 92%);
+  --color-app-White: hsl(0, 0%, 100%);
+
+  
 }
 
 html,
 body {
-  @apply bg-white dark:bg-gray-950;
+  @apply 
+    min-h-full
+    flex flex-row justify-center items-center
+    text-[14px]
+    bg-app-Cream text-app-black
+    
 
-  @media (prefers-color-scheme: dark) {
-    color-scheme: dark;
-  }
+  
 }
